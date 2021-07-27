@@ -1,6 +1,8 @@
 
-I'm doing a game that is similar to Flappy Bird.
+I'm doing a game that is similar to Flappy Bird called Floppy Seagull.
 There will be blocks coming and you have to dodge them by jumping mid air, If you get hit by a block you lose. If you pass by 100 blocks you win, slowly the blocks travel faster the longer the game continues.
+
+you press space to jump and that's it.
 
 
 

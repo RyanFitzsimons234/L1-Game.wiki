@@ -4,11 +4,7 @@ There will be blocks coming and you have to dodge them by jumping mid air, If yo
 
 you press space to jump and that's it.
 
-The variables are 
-player x pos
-player y pos
-player x speed
-player y speed
+The variables are : player x position, player y position, player x speed, player y speed
 
 
 

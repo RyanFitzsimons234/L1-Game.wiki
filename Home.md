@@ -1,9 +1,10 @@
 Variables  
 
-playerXpos, playerYpos, playerSize(Const) 
+playerXpos, playerYpos, playerXspeed, playerYspeed,
+jumppower, superjump, fallpower, fallrate
 
-playerXspeed, playerYspeed 
-
+player_size (const), left_key(const), up_key(const)
+right_key(const), down_key(const), space_key(const)
  
 
 gameRun = true // this is for running game and game over 
@@ -42,7 +43,7 @@ Keyup // runs keyPressed function
 
 Functions  
 
-Mainloop // runs 60times per second basic runs game 
+Mainloop // runs 20times per second basic runs game 
 
 //if gameRun == true then run all functions inside it 
 

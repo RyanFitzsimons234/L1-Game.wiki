@@ -1,10 +1,4 @@
-
-I'm doing a game that is similar to Flappy Bird called Floppy Seagull.
-There will be blocks coming and you have to dodge them by jumping mid air, If you get hit by a block you lose. for each block that doesn't hit you, you get a point. There is no way to win but you can try to get a higher score.
-
-you press space to jump and that's it.
-
-The variables are : Variables  
+Variables  
 
 playerXpos, playerYpos, playerSize(Const) 
 
@@ -18,7 +12,7 @@ gameRun = true // this is for running game and game over
 
 Array  
 
-Enemies (old muliple objects for enemy info) 
+Enemies (hold multiple objects for enemy info) 
 
  
 
@@ -99,20 +93,3 @@ moveEnemies
 colorRect 
 
 // draws rectangle gets x,y,w,h, color  
-
-
-
-
-What is the game
-
-
-
-
-How do you win/lose
-
-What controls
-
-List functions needed
-behaviour in the func
-
-list vars/ consts needed
